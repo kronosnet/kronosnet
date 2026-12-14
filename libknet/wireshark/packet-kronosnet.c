@@ -651,7 +651,7 @@ proto_register_kronosnet(void)
     /* Prefs to get encryption parameters */
     kronosnet_module = prefs_register_protocol(proto_kronosnet, NULL);
     prefs_register_filename_preference(kronosnet_module, "private_key_file", "Private key filename",
-                                     "File containting key used to encryption",
+                                     "File containing key used to encryption",
                                        &kronosnet_private_key_file, false);
     prefs_register_string_preference(kronosnet_module, "crypto_cipher", "Crypto Cipher",
                                      "encrpytion cipher",
